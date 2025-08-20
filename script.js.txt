@@ -1,0 +1,30 @@
+let ingredients = [];
+let recipes = [];
+
+function addIngredient() {
+  const name = document.getElementById('ingredientName').value;
+  const price = parseFloat(document.getElementById('ingredientPrice').value);
+  if (!name || isNaN(price)) return alert("Fill all fields!");
+  ingredients.push({ name, price });
+  renderIngredients();
+  document.getElementById('ingredientName').value = '';
+  document.getElementById('ingredientPrice').value = '';
+}
+
+function renderIngredients() {
+  const list = document.getElementById('ingredientList');
+  list.innerHTML = ingredients.map(i => `<div>🍅 ${i.name} — $${i.price}/unit</div>`).join('');
+}
+
+function addRecipe() {
+  const name = document.getElementById('recipeName').value;
+  if (!name) return alert("Enter recipe name!");
+  recipes.push({ name, items: [] });
+  renderRecipes();
+  document.getElementById('recipeName').value = '';
+}
+
+function renderRecipes() {
+  const list = document.getElementById('recipeList');
+  list.innerHTML = recipes.map(r => `<div>🍲 ${r.name}</div>`).join('');
+}

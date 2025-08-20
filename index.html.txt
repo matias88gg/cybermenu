@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CyberMenu 3000</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🌌 CyberMenu 3000</h1>
+
+  <!-- Add Ingredient -->
+  <div class="card">
+    <h2>Add Ingredient</h2>
+    <input id="ingredientName" placeholder="Name">
+    <input id="ingredientPrice" type="number" step="0.01" placeholder="Price per unit">
+    <button onclick="addIngredient()">Add</button>
+    <div id="ingredientList"></div>
+  </div>
+
+  <!-- Add Recipe -->
+  <div class="card">
+    <h2>Create Recipe</h2>
+    <input id="recipeName" placeholder="Recipe Name">
+    <button onclick="addRecipe()">Save Recipe</button>
+    <div id="recipeList"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
